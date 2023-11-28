@@ -49,6 +49,7 @@ Static_Object
 * Constraint Network: Defines pairs of RBD objects that should be constrained together.
 * Glue Constraint: Glues pieces together by their constraints, data name looks for the constraint name, ex: if the s@constraint_glue = "Glue", the Data name needs to be "Glue".
 * Boolean fracture: Fractures mesh by input geo. Input geo(cutting plane) will transfer geo to the sliced face, so you may need more geo. Takes both 2D and 3D input geo. Can be buggy.
+* Measure: Measures area, you can do this on a per piece basis to cull large/small geo.
 
 ### Random Tips
 * Depending on the size of the mesh, you may need to adjust the collision padding as it can have a greater affect at smaller scales. 
