@@ -15,8 +15,6 @@ Constraints
 * Many different types of constraints
 
 Simulation
-* Bullet_RBD_Solver
-* RBD Solver
-* Static Solver
-* Rigid_Body_Solver
-* Almost always use the Rigid_Body_Solver
+* Bullet_RBD_Solver, RBD Solver, Static Solver, Rigid_Body_Solver
+* Almost always use the Rigid_Body_Solver with the Bullet Solver engine
+* You need an Object to describe what the geo will be doing (RBD_Fractured_Object, RBD_Packed_Object, RBD_Object, Static_Object, RBD_Point_Object)
