@@ -9,6 +9,7 @@ Interestingly, there are few ways to choose the data location for the geometry i
 * Using 0,1,2,3 as the geohandle for directly connected nodes
 * Using "op:../node_location" as the string attribute to reference a separate node.
 * Creating a spare input parameter, choosing the desired node to reference and using -1 to indicate its direction.
+* For a parameter you can right click, go to reference, choose scene data, select the desired node then select the desired attribute.
 
 [Use Date from a node instead of a file (op:)](https://www.sidefx.com/docs/houdini/io/op_syntax.html)
 
