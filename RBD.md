@@ -19,5 +19,18 @@ Simulation
 * Almost always use the Rigid_Body_Solver with the Bullet Solver engine
 * You need an Object to describe what the geo will be doing (RBD_Fractured_Object, RBD_Packed_Object, RBD_Object, Static_Object, RBD_Point_Object)
 
+### Objects
+RBD_Object
+* Creates an object for RBD simulations. This does not require packed primitives. This will create a single object from input geo.
+
+RBD_Fractured_Object
+* Creates multiple RBD Objects for RBD simulations. Allows for the object to break into individual pieces.
+
+RBD_Packed_Object
+* Works off of points, this is faster and allows us to use point affecting nodes, such as pops.
+
+Static_Object
+* Not affected by gravity or anything in the scene.
+
 ### Random Tips
 * Depending on the size of the mesh, you may need to adjust the collision padding as it can have a greater affect at smaller scales. 
