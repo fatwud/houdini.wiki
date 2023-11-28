@@ -33,6 +33,9 @@ Constraints can be made outside of DOPs, or they can be made inside of DOPs with
 * Almost always use the Rigid_Body_Solver with the Bullet Solver engine
 * You need an Object to describe what the geo will be doing (RBD_Fractured_Object, RBD_Packed_Object, RBD_Object, Static_Object, RBD_Point_Object)
 
+### Caching
+* When caching, instead of caching out the whole simulation you can use the ****Dop Import*** node, with the dopnet referenced and the import style set to ****Create Points to Represent Objects**** to save out only the points, this makes the file size very small. You can then pair this with a ****Transform Pieces**** node to feed in the template point and the original pieces, matching by the name attribute to copy them back over. 
+
 ### Objects
 RBD_Object
 * Creates an object for RBD simulations. This does not require packed primitives. This will create a single object from input geo.
