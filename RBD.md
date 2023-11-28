@@ -57,5 +57,6 @@ Static_Object
 
 ### Random Tips
 * Depending on the size of the mesh, you may need to adjust the collision padding as it can have a greater affect at smaller scales.
-* When running the clean node to delete attributes, packed primitives will always need the ****path**** and ****name**** attributes, useful to keep the ****N**** attribute as well.
+* When running the clean node to delete attributes, ****packed primitives**** will always need the ****path**** and ****name**** attributes, useful to keep the ****N**** attribute as well. Likewise, constraints will need the ****constraint_name**** and the ****name**** attributes. 
+
 * Attribute string editor can let you change the string of the name node after the fact, ex from piece to stone. You may need to check ****Use regular expressions****. This can also be done inside of the assemble node.
