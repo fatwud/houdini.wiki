@@ -15,6 +15,8 @@ Fracturing
 * Each polyline has a constraint_type prim attribute that specifies the constraint type. Ex, constraint_glue, constraint_soft
 * Addition prim attributes can be stored to adjust the constraints, such as strength for glue, or stiffness & dampening for soft.
 
+Constraints can be made outside of DOPs, or they can be made inside of DOPs with the Anchor Nodes.
+
 
 Simulation
 * Bullet_RBD_Solver, RBD Solver, Static Solver, Rigid_Body_Solver
