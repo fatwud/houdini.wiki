@@ -7,6 +7,7 @@ We can break this down into 3 main steps
 Fracturing
 * Usually takes place before the simulation, but dynamic fracturing can occur.
 * Many types of fracturing (voronoi vs boolean)
+* When using voronoi fracturing, it can be useful first to create a vdb from polygons (set to fog), then feed that into the scatter node as this will generate points inside of the mesh instead of just on the surface.
 
 ### Constraints
 * Holds the pieces together
@@ -42,5 +43,7 @@ Static_Object
 * Connect Adjacent Pieces: Uses the centroid of each packed primitive to connect pieces. 
 * Constraint Network: Defines pairs of RBD objects that should be constrained together.
 * Glue Constraint: Glues pieces together by their constraints, data name looks for the constraint name, ex: if the s@constraint_glue = "Glue", the Data name needs to be "Glue".
+* Boolean fracture: Fractures mesh by input geo. Input geo(cutting plane) will transfer geo to the sliced face, so you may need more geo. Can be buggy.
+
 ### Random Tips
 * Depending on the size of the mesh, you may need to adjust the collision padding as it can have a greater affect at smaller scales. 
