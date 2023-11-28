@@ -8,7 +8,7 @@ Fracturing
 * Usually takes place before the simulation, but dynamic fracturing can occur.
 * Many types of fracturing (voronoi vs boolean)
 
-Constraints
+### Constraints
 * Holds the pieces together
 * 2 point Polyline primitive that stores the constraint information
 * Points identify pieces by the name attribute
@@ -39,6 +39,6 @@ Static_Object
 * Assemble: Can create packed geo for each individual piece, looks at connectivity.
 * Connect Adjacent Pieces: Uses the centroid of each packed primitive to connect pieces. 
 * Constraint Network:
-* Glue Constraint: Glues pieces together by their constraints, data name looks for s@constraint_glue = "sampleName".
+* Glue Constraint: Glues pieces together by their constraints, data name looks for the constraint name, ex: if the s@constraint_glue = "Glue", the Data name needs to be "Glue".
 ### Random Tips
 * Depending on the size of the mesh, you may need to adjust the collision padding as it can have a greater affect at smaller scales. 
