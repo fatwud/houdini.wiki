@@ -20,6 +20,9 @@ Fracturing
 
 Constraints can be made outside of DOPs, or they can be made inside of DOPs with the Anchor Nodes.
 
+### Concave & Convex
+* Concave: Pieces cave inwards, costly to sim
+* Convex: Creates convex hull surrounding each piece. Faster to sim, but may not lay flat properly due to hull issues.
 
 Simulation
 * Bullet_RBD_Solver, RBD Solver, Static Solver, Rigid_Body_Solver
