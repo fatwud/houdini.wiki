@@ -32,5 +32,9 @@ RBD_Packed_Object
 Static_Object
 * Not affected by gravity or anything in the scene.
 
+### Nodes
+* Pack: Creates a single packed geo representing all pieces.
+* Assemble: Can create packed geo for each individual piece, looks at connectivity.
+
 ### Random Tips
 * Depending on the size of the mesh, you may need to adjust the collision padding as it can have a greater affect at smaller scales. 
