@@ -10,9 +10,11 @@ Fracturing
 
 Constraints
 * Holds the pieces together
-* Polyline primitive that stores the constraint information
+* 2 point Polyline primitive that stores the constraint information
 * Points identify pieces by the name attribute
-* Many different types of constraints
+* Each polyline has a constraint_type prim attribute that specifies the constraint type. Ex, constraint_glue, constraint_soft
+* Addition prim attributes can be stored to adjust the constraints, such as strength for glue, or stiffness & dampening for soft.
+
 
 Simulation
 * Bullet_RBD_Solver, RBD Solver, Static Solver, Rigid_Body_Solver
@@ -35,6 +37,8 @@ Static_Object
 ### Nodes
 * Pack: Creates a single packed geo representing all pieces.
 * Assemble: Can create packed geo for each individual piece, looks at connectivity.
-
+* Connect Adjacent Pieces: Uses the centroid of each packed primitive to connect pieces. 
+* Constraint Network:
+* Glue Constraint: Glues pieces together by their constraints, data name looks for s@constraint_glue = "sampleName".
 ### Random Tips
 * Depending on the size of the mesh, you may need to adjust the collision padding as it can have a greater affect at smaller scales. 
