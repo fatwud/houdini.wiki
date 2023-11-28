@@ -8,6 +8,7 @@ Fracturing
 * Usually takes place before the simulation, but dynamic fracturing can occur.
 * Many types of fracturing (voronoi vs boolean)
 * When using voronoi fracturing, it can be useful first to create a vdb from polygons (set to fog), then feed that into the scatter node as this will generate points inside of the mesh instead of just on the surface.
+* Best practice to mix different fracturing methods together to create interesting looks and increase the variation.
 
 
 ### Constraints
