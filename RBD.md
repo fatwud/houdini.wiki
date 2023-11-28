@@ -24,7 +24,11 @@ Constraints can be made outside of DOPs, or they can be made inside of DOPs with
 * Concave: Pieces cave inwards, costly to sim
 * Convex: Creates convex hull surrounding each piece. Faster to sim, but may not lay flat properly due to hull issues.
 
-Simulation
+### Name Attribute
+* Identifies each piece of the simulation, typically a string.
+* Each point needs a unique name with the packed RBD object
+
+### Simulation
 * Bullet_RBD_Solver, RBD Solver, Static Solver, Rigid_Body_Solver
 * Almost always use the Rigid_Body_Solver with the Bullet Solver engine
 * You need an Object to describe what the geo will be doing (RBD_Fractured_Object, RBD_Packed_Object, RBD_Object, Static_Object, RBD_Point_Object)
