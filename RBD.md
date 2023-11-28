@@ -49,11 +49,12 @@ Static_Object
 ### Nodes
 * Pack: Creates a single packed geo representing all pieces.
 * Assemble: Can create packed geo for each individual piece, looks at connectivity.
-* Connect Adjacent Pieces: Uses the centroid of each packed primitive to connect pieces. 
+* Connect Adjacent Pieces: Uses the centroid of each packed primitive to connect pieces. The find boundary connections options gives you the ability to connect constraints via clusters, which can be driven by attributes (this operates on a point level). If you have different constraints you will need to give them their own name (via s@constraint_name = "sampleName" to be read later on in DOPS.
 * Constraint Network: Defines pairs of RBD objects that should be constrained together.
 * Glue Constraint: Glues pieces together by their constraints, data name looks for the constraint name, ex: if the s@constraint_glue = "Glue", the Data name needs to be "Glue".
 * Boolean fracture: Fractures mesh by input geo. Input geo(cutting plane) will transfer geo to the sliced face, so you may need more geo. Takes both 2D and 3D input geo. Can be buggy.
 * Measure: Measures area, you can do this on a per piece basis to cull large/small geo.
 
 ### Random Tips
-* Depending on the size of the mesh, you may need to adjust the collision padding as it can have a greater affect at smaller scales. 
+* Depending on the size of the mesh, you may need to adjust the collision padding as it can have a greater affect at smaller scales.
+* When running the clean node to delete attributes, packed primitives will always need the ****path**** and ****name**** attributes.
