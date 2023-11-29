@@ -1,1 +1,1 @@
-Welcome to the houdini wiki!
+See the side index.
