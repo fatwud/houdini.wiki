@@ -1,0 +1,2 @@
+### For each piece
+* By default, the piece attribute is set to class for connectivity. You can change this on the ****foreach_end**** to be update to use ****name**** instead. The advantage of this is that for objects with a lot of pieces it may break it down in a more optimal way if they have name attributes assigned. 
