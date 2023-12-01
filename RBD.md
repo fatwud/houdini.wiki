@@ -70,6 +70,7 @@ Static_Object
 * For more stable motion blur you can triangulate your mesh to make sure there are no n-gons with the divide node.
 * When you go to reassemble you need to make sure you transfer back the original path. 
 * Another thing you can do to help motion blur is to make sure it is calculated on a curved basis instead of linear, this can be done under the instancing tab in the Redshift Geo setting with the Compute Sub-frame Geometry (Deformation)
+* By default, if on the creation frame you have objects that are intersecting they will not be treated as such until the leave each other convex hull. You can force this with a wrangle, with the attribute i@found_overlap = 1;
 
 
 ### RBD States
