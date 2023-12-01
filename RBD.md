@@ -98,3 +98,6 @@ How quickly an object will slow down when sliding on a surface.
 
 # Retiming
 If you are having issues with retiming, you can try to remove the ID attribute and leave just the name.
+
+# Materials
+* It is very useful to create a rest node that lives on the unpacked geo for triplanar and other projections.
