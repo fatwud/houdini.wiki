@@ -36,3 +36,5 @@ You can convert from a 4x4 to 3x3 matrix by casting it via matrix3 m = matrix3(m
 To generate the full matrix you can do matrix m = primintrinsic(0, "packedfulltransform", @ptnum);
 
 Packed matrix transformation is a bit different, and there are a few different options available.
+
+# Quaterions
