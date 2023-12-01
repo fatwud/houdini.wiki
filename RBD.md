@@ -69,6 +69,9 @@ Static_Object
 * Attribute string editor can let you change the string of the name node after the fact, ex from piece to stone. You may need to check ****Use regular expressions****. This can also be done inside of the assemble node.
 * For more stable motion blur you can triangulate your mesh to make sure there are no n-gons with the divide node.
 * When you go to reassemble you need to make sure you transfer back the original path. 
+* Another thing you can do to help motion blur is to make sure it is calculated on a curved basis instead of linear, this can be done under the instancing tab in the Redshift Geo setting with the Compute Sub-frame Geometry (Deformation)
+
+
 ### RBD States
 * Active: The forces and relationships within DOPS are allowed to affect this object. Objects that are active are also allowed to affect other object.
 * Static: The forces and relationships within DOPS are not to affect this object. Other objects are allowed to collide with static objects.
