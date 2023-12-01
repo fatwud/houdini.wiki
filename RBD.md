@@ -75,3 +75,5 @@ If deforming is explicitly set in vex before the sim it will override the initia
 However, unlike using the option in the node, if we set the i@deforming = 1, we can change this later on since it is rebuilding it every step. You will need to check the ****overwrite attributes**** in the RBD Packed Object node.
 
 If the initial object type is set to Creative Active Objects, it will become an active object (and have forces), however if it is set to Create Static Objects, at the end of any transformation that occurs it will just stay in the same place.
+
+i@animated=1 will only work for static objects, where as i@deforming will work for both active and static objects.
