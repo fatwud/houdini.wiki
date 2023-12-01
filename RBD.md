@@ -70,3 +70,8 @@ Static_Object
 * Deforming: The deforming attribute tells the solver that it needs to update the object at every step. It will not take object level transforms. The collision mesh gets re-built at every step of the simulation.
 * Animated: The animated only updates the position of the object and does not re-build the collision of the mesh at each step. Animated is faster than deforming because it does not need to re-build the collision mesh at each step, but it is limited to only work on static objects. Objects which have animated=1 will not pick up object level transformations unless the "Use object transform" option has been turned on.
 This will not work with active objects. If the mesh itself does not deform, but instead just transforms use this instead as it will be faster.
+
+If deforming is explicitly set in vex before the sim it will override the initial object type on the RBD packed object node to force it to be deforming.
+However, unlike using the option in the node, if we set the i@deforming = 1, we can change this later on since it is rebuilding it every step. You will need to check the ****overwrite attributes**** in the RBD Packed Object node.
+
+If the initial object type is set to Creative Active Objects, it will become an active object (and have forces), however if it is set to Create Static Objects, at the end of any transformation that occurs it will just stay in the same place.
