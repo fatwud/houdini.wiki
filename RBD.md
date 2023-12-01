@@ -17,6 +17,10 @@ Fracturing
 * Points identify pieces by the name attribute
 * Each polyline has a constraint_type prim attribute that specifies the constraint type. Ex, constraint_glue, constraint_soft
 * Addition prim attributes can be stored to adjust the constraints, such as strength for glue, or stiffness & dampening for soft.
+* A good starting point for constraint strength is to identify the mass of the object that is going to hit it and write that into the strength (if needed). Once you raise or lower the strength until it just starts to break you can start to affect the other attributes.
+* Half life: When a constraint gets hit, it will transfer the force to other constraints. This will decrease over time. The half-life is a measure of the duration of this transfer. A value of 0.1 will imply that it takes 1/10 of a second to reach 1/2 of what is happening on the constraint. Increasing the half life will increase the amount of force that is transferred, decreasing the half life will decrease the amount of force that is transferred.
+* Changing the half life can help adjust non direct movement (ex, if something breaks through a wall, it can help with bricks falling off that weren't directly hit).
+
 
 Constraints can be made outside of DOPs, or they can be made inside of DOPs with the Anchor Nodes.
 
@@ -77,3 +81,17 @@ However, unlike using the option in the node, if we set the i@deforming = 1, we 
 If the initial object type is set to Creative Active Objects, it will become an active object (and have forces), however if it is set to Create Static Objects, at the end of any transformation that occurs it will just stay in the same place.
 
 i@animated=1 will only work for static objects, where as i@deforming will work for both active and static objects.
+
+Workflow
+1) Does the object need to be active or static?
+and
+2) Does the object need to be animated or deforming?
+
+### Density & Mass
+By default the bullet solver will look at the overall volume of the mesh, then multiply it by the density, this is how the mass attribute is calculated. You can uncheck compute mass to set it directly either on the RBD Packed object, or earlier outside of the DOPNET in a wrangle.
+
+### Bounce
+The elasticity of the object. This controls the transfer of energy. Values closer to 1 will be more bouncy, values closer to 0 will be less bouncy.
+
+### Friction
+How quickly an object will slow down when sliding on a surface.
