@@ -37,4 +37,6 @@ To generate the full matrix you can do matrix m = primintrinsic(0, "packedfulltr
 
 Packed matrix transformation is a bit different, and there are a few different options available.
 
+When using the setpackedtransform for scale and rotation you will need to move the packed primitive back to its pivot position. This can be done by accessing the pivot with ****vector pivot = primintrinsic(0, "pivot", @primnum);****, then using the translate function ****translate(m, pivot)****. Note however, that you need to let your matrix m, be a 4x4 instead of a 3x3 in order to include the positional information. Just set as **** matrix m = ident();****
+
 # Quaterions
