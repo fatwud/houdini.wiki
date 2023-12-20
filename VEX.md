@@ -19,7 +19,7 @@ The attribute wrangle node is the first step in using VEX. It is responsible for
 # Matrix Transformations
 Transformations can be broken down into 2 different groups (in a simple sense).
 1) Global transformation: Translate, rotate, scale occur around origin as a reference point. This means that if you apply a rotation and your object is away from origin, it will rotate around the origin.
-2) Local transformations: Translate, rotate and scale occur around the centroid as a reference point. This means that if you apply a rotation, your object will turn in space around itself.
+2) Local transformations: Translate, rotate and scale occur around the centroid as a reference point. This means that if you apply a rotation, your object will turn in space around itself. To do this you need to move the points to origin based on the pivot, apply the transformation, then move it back into place based on the pivot.
 
 For global transformations, you create an identity matrix, apply the transforms to it, then multiply it against the current position.
 
