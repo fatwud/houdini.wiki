@@ -14,7 +14,9 @@ Interestingly, there are few ways to choose the data location for the geometry i
 [Use Date from a node instead of a file (op:)](https://www.sidefx.com/docs/houdini/io/op_syntax.html)
 
 # Attribute Wrangle
-The attribute wrangle node is the first step in using VEX. It is responsible for allowing Vex to iterate over 
+The attribute wrangle node is the first step in using VEX. It is responsible for allowing Vex to iterate over various points, primitives, ect.
+
+* The ****@elemnum**** attribute contains the index of the current point/primitive. 
 
 # Matrix Transformations
 Transformations can be broken down into 2 different groups (in a simple sense).
