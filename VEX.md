@@ -19,8 +19,8 @@ The attribute wrangle node is the first step in using VEX. It is responsible for
 * The ****@elemnum**** attribute contains the index of the current point/primitive. 
 
 # Core Concepts
-* While loops: Tests to see if a condition is true, if it is execute the code encased. While loops can evaluate to false preventing the code from running.
-* Do loops: Execute this doe, while this condition is true. The code will always be ran, at least on the first loop, then decide if it should stop. If this runs inside of a dopnet, it will still execute every single frame as each frame is another chance to be evaluated. It may not run more than once per frame, but it will still run once none the less.
+* While loops: Tests to see if a condition is true, if it is execute the code encased. While loops can evaluate to false preventing the code from running. Important to put the ****break**** function in to prevent it from running infinitely.
+* Do loops: Execute this, while this condition is true. The code will always be ran, at least on the first loop, then decide if it should stop. If this runs inside of a dopnet, it will still execute every single frame as each frame is another chance to be evaluated. It may not run more than once per frame, but it will still run once none the less.
 * Vex shorthand (Aka Ternary Operator)
 You can short one line if-else statements using the following format @Cd = (@ptnum < 24) ? {1,0,0} : {0,1,0};
 Where the ? will return the first argument if true or the second argument if false, these are separated by the :.
