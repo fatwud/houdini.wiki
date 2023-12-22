@@ -18,6 +18,10 @@ The attribute wrangle node is the first step in using VEX. It is responsible for
 
 * The ****@elemnum**** attribute contains the index of the current point/primitive. 
 
+# Core Concepts
+* While loops: Tests to see if a condition is true, if it is execute the code encased. While loops can evaluate to false preventing the code from running.
+# Do loops: Execute this doe, while this condition is true. The code will always be ran, at least on the first loop, then decide if it should stop.
+
 # Matrix Transformations
 Transformations can be broken down into 2 different groups (in a simple sense).
 1) Global transformation: Translate, rotate, scale occur around origin as a reference point. This means that if you apply a rotation and your object is away from origin, it will rotate around the origin.
