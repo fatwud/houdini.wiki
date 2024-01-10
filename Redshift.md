@@ -1,2 +1,2 @@
-### UDIM
-In order to import UDIM textures correctly you need to change the ending of the file name in the RS Texture node to <UDIM>
+### Material Override
+* For Houdini, go to the ROP Redshift settings, check override material, and replace with a clay material. Unfortunately there is no default clay preset inside of Houdini.
