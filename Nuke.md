@@ -1,5 +1,6 @@
 Core Fundamentals
 1) Tracking:
+
 2) Levels: Composited elements must match or fit the overall color tone and contrast level of the shot.
 ### 3 Main Components
 * Luminance: 
@@ -14,6 +15,17 @@ Making sure overall color matches as it will affect highlights, midtones and sha
 
 * Saturation:
 Making sure objects are not over or under saturated.
+
+3) Grain: Composited elements much match the grain in the shot.
+* Composited elements need to have grain that matches our original footage.
+* Grain may need to be removed from elements to a) allow matched grain to be applied b) work with more precision, especially with keying.
+* As much as possible work with degrained plates when doing keys.
+Main characteristics to matching grain
+1. Intensity
+2. Luminance Curve: Digital cameras have heavy grain in blacks (especially in blue channel) and very light grain in the highlights (will vary in each color channel by luminance)
+3. Size
+4. Sharpness & Softness
+5. Irregularity & Shape 
 
 
 ### Grade node
