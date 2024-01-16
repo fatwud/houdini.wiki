@@ -27,7 +27,12 @@ Main characteristics to matching grain
 4. Sharpness & Softness
 5. Irregularity & Shape 
 
-
+4) Edge Detail: Composited elements must maintain proper edge detail as layering occurs within the shot.
+* Sharp footage should have a sharp key, soft footage a soft footage.
+* Steps for keying or roto (Matte extraction)
+1. Extract the edges so they match the original footage in detail and shape.
+2. Modify the edge color to fit with the new background.
+3. Modify the edge position and softness to fit within the new background (if necessary).
 ### Grade node
 https://www.chrisbturner.com/blog/nukes-grade-node-demystified
 * Used for creative grading purposes (adjusting contrast or brightness) and technical value adjustment (fitting depth pass values into the visible normal range, alpha modification, keying, ect).
