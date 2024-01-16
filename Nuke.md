@@ -45,7 +45,7 @@ Main characteristics to matching grain
 * Chromatic aberration
 * Vignette
 * Lens Distortion
-* Glow & Light Wrap: Easy to overglow, match reference is the most important.
+* Glow & Light Wrap: Easy to overglow, match reference is the most important. Glowden Rule: Dial in your glow to the amount to where you think it looks correct, now cut it in half.
 
 ### Grade node
 https://www.chrisbturner.com/blog/nukes-grade-node-demystified
