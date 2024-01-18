@@ -42,7 +42,7 @@ Main characteristics to matching grain
 
 6) Lens FX: Composited elements must match the imperfections created in footage by the practical lens.
 * Lens Flare
-* Chromatic aberration
+* Chromatic aberration: Slight shifts & imperfections in the lens over bright spots, halation, color fringe.
 * Vignette
 * Lens Distortion
 * Glow & Light Wrap: Easy to overglow, match reference is the most important. Glowden Rule: Dial in your glow to the amount to where you think it looks correct, now cut it in half.
