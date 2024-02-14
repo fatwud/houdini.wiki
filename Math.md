@@ -9,6 +9,8 @@ A 3x3 identify matrix would read as
 Effectively, you can think of it like this. By default, for a 3x3 the top row, (1,0,0) is x facing in the x direction.
 For the middle row, (0,1,0) is y facing in the y direction.
 And for the bottom row, (0,0,1) is z facing in the z direction.
+Manipulating this will manipulate the way each vector faces.
+
 
 Sin & Cosine functions
 y = _A_cos(_Bx_ - _C_) + _D_
