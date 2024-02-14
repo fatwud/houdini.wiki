@@ -1,6 +1,7 @@
 # Matrix Manipulation
 One of the core concepts of matrix manipulation is the identity matrix, generated in Houdini with the ident() function.
-A 3x3 identify matrix would read as ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/41e7cbed13b2f1ebfd2280887ba113427c7378ff)
+A 3x3 identify matrix would read as 
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/41e7cbed13b2f1ebfd2280887ba113427c7378ff)
 
 
 
