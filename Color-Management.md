@@ -64,3 +64,14 @@ Main sRGB of note
 - Adobe RGB (Linear) (Printing)
 
 Depending on the bit depth, the transform may not get attached to the file, in the case of 32bit, the application is responsible for the transform instead. Not all image formats support embedded ICC profiles. Linear EXR 32 bit file will not have the same effect as 8 or 16 bit.
+
+LUTs (look up tables) are a way of tone mapping images. They also give us the ability to change from one color space to another.
+They are a set of instructions for remapping pixel values.
+There are 2 kinds, 1D and 3D LUTs.
+
+1D: Converts an input luminance value to an output luminance value.
+Contains 3 separate tables, one for each of the RGB channels to be checked against.
+The software will look at a pixel, identify the luminance value, reference against the table, then change the value to the new one.
+This is done on a Per Channel, Per Pixel basis. For simple adjustments like contrast.
+
+3D: More complex adjustments. Represented as a color cube, which represents the color space of the image. Every variation a pixel could be exists within the 3D space. moves one 
