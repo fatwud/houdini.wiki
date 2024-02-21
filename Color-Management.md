@@ -38,6 +38,16 @@ We want to work on scene referred pixels as much as possible, apply any transfor
 In CG, you want to feed the engine the purest information possible. Where this goes wrong a lot of the time is the saving of input assets into the wrong color space. Ex; If you save a texture from Substance Painter to a JPG (sRGB) and feed it to a render engine, often the output of the engine may have a color space on it, effectively applying the transformation twice. This can create muddy highlights or clipped grays.
 
 Linear workflow refers to calculating things on scene referred data.
-Linear workflow and ACES are not the same thing, linear means working on uncolor corrected data, it is NOT a color space.
+Linear workflow and ACES are not the same thing, linear means working on un-color corrected data, it is NOT a color space.
 Linear and RAW mean the same thing.
 
+sRGB stands for "Standard Red Green and Blue"
+Made in 1996 by HP and Microsoft to have the same color profile across devices.
+1) It is a color space/gamut/color profile which defines color primaries relative to the CIE diagram.
+- Contains only about 36% of the colors we can see.
+2) It is a transform function, transforming scene referred colors into something our monitors are designed to display toward our eyes using gamma.
+
+CRT monitors due to the voltage input would affect the scene referred data by struggling brightening the dark areas.
+To fix this issue, they applied a gamma correction of 2.2 (inversing the curve) to bring it back to center.
+
+![Gamma correction](https://learnopengl.com/img/advanced-lighting/gamma_correction_gamma_curves.png)
