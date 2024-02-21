@@ -22,5 +22,6 @@ For CG, if you use ACES at the beginning instead of sRGB, you have a wider color
 
 Basic Steps
 1) Houdini (Set to ACES)
-2) Send lineally to compositing program
+2) Send lineally to compositing program (no need to make it nice for viewing on monitor).
 3) Save out in needed color space.
+
