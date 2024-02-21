@@ -38,3 +38,6 @@ We want to work on scene referred pixels as much as possible, apply any transfor
 In CG, you want to feed the engine the purest information possible. Where this goes wrong a lot of the time is the saving of input assets into the wrong color space. Ex; If you save a texture from Substance Painter to a JPG (sRGB) and feed it to a render engine, often the output of the engine may have a color space on it, effectively applying the transformation twice. This can create muddy highlights or clipped grays.
 
 Linear workflow refers to calculating things on scene referred data.
+Linear workflow and ACES are not the same thing, linear means working on uncolor corrected data, it is NOT a color space.
+Linear and RAW mean the same thing.
+
