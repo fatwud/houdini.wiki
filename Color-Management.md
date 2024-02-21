@@ -25,3 +25,16 @@ Basic Steps
 2) Send lineally to compositing program (no need to make it nice for viewing on monitor).
 3) Save out in needed color space.
 
+If you are rendering and the output looks weird, it is probably because the view space is linear and it doesn't have a color transform on it for you to view it on your monitor (usually looks weird). 
+
+The color space you choose will affect the lights, textures and settings of the render engine.
+
+Scene referred vs Display referred 
+Scene referred: The data (color information), un-altered in anyway. No color transformation or codex applied.
+This could be through of as the ingredients you feed the engine.
+
+Display referred: Any manipulation after the raw information.
+We want to work on scene referred pixels as much as possible, apply any transformation to the original, truest form before applying color correction.
+In CG, you want to feed the engine the purest information possible. Where this goes wrong a lot of the time is the saving of input assets into the wrong color space. Ex; If you save a texture from Substance Painter to a JPG (sRGB) and feed it to a render engine, often the output of the engine may have a color space on it, effectively applying the transformation twice. This can create muddy highlights or clipped grays.
+
+Linear workflow refers to calculating things on scene referred data.
