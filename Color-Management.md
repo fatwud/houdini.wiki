@@ -49,5 +49,18 @@ Made in 1996 by HP and Microsoft to have the same color profile across devices.
 
 CRT monitors due to the voltage input would affect the scene referred data by struggling brightening the dark areas.
 To fix this issue, they applied a gamma correction of 2.2 (inversing the curve) to bring it back to center.
+The inverse of a 2.2 correction 0.454.
 
 ![Gamma correction](https://learnopengl.com/img/advanced-lighting/gamma_correction_gamma_curves.png)
+
+Even though we don't use CRT monitors anymore, if you use sRGB it will still require the gamma correction to show you things properly.
+
+Gamma affects the midtones heavily.
+
+ICC profiles are the color profiles of the display.
+Depending on the implementation and type of RGB may affect only the transform, only the primaries or both.
+Main sRGB of note
+- sRGB IEC61966-2.1 (Linear) (Most applications)
+- Adobe RGB (Linear) (Printing)
+
+Depending on the bit depth, the transform may not get attached to the file, in the case of 32bit, the application is responsible for the transform instead. Not all image formats support embedded ICC profiles. Linear EXR 32 bit file will not have the same effect as 8 or 16 bit.
