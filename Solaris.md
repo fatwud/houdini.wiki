@@ -8,6 +8,11 @@ Primitive kinds: A tagging function of USD for defining the use of a primitive w
 > Assembly: An important compiled asset made up of various other assets. Eg: A house made up of windows, doors, walls  ect.
 > Groups: Arbitrary groupings of other primitives. This can be a parent to any set of familial or similar components/assemblies.
 
+Packed Primitives
+- By default Solaris will create instances of the primitives
+
+Blue text in LOPs and Solaris context means that they are instances of an object (often referenced from the Prototype primitive). This reuses memory but can have individual transforms.
+
 ## Redshift
 
 # Activating Motion Blur
