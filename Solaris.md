@@ -25,6 +25,11 @@ Component builder: 4 Different nodes that
 4) Outputs to disk as USD.
 Under the advanced settings, there is the "Geo Variant Name", it will by default set to $OS,can be useful to name the node to assetName_variant.
 
+Reference node: Reference the contents of an external USD file/or layers created by other LOP nodes into a branch of the existing scene graph tree. Can also remove or replace existing references. 
+
+Component Geometry Variant node: Add all of the component geometries into a single variant set.
+Explore Variants node: Vizualise, set or extract variants on a primitive.
+
 ## Redshift
 
 # Activating Motion Blur
