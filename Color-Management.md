@@ -74,4 +74,4 @@ Contains 3 separate tables, one for each of the RGB channels to be checked again
 The software will look at a pixel, identify the luminance value, reference against the table, then change the value to the new one.
 This is done on a Per Channel, Per Pixel basis. For simple adjustments like contrast.
 
-3D: More complex adjustments. Represented as a color cube, which represents the color space of the image. Every variation a pixel could be exists within the 3D space. moves one 
+3D: More complex adjustments. Represented as a color cube, which represents the color space of the image. Every variation a pixel could be exists within the 3D space. moves one spot to another spot in the cube. This is a transformation. Specifically each color is a unique combination of hue, saturation and luminance values. It would be too much data to represent every point in the cube, instead it is broken down into "nodes" and any points that fall in between nodes are interpolated. Often when you download a 3dlut it can come in different grid sizes, representing different resolutions. Low grid sizes can result in banding artifacts. 
