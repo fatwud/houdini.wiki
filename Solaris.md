@@ -1,4 +1,5 @@
 USD Primitive: Any element in your USD scene. Each primitive can perform a different function.
+Primitive Type: The type of primitive defined by its function in the scene, Camera, Lights, meshes, materials.
 Xform: A parent primitive which can be moved around. Any primitive which is a child of an an xform will inherit the transformation from the xform.
 Scope: A parent primitive which cannot be moved around. Useful for organizing your scene and nesting primitives within other primitives.
 Sublayer: Imports from USD files or other LOP node chains. Most basic way to add USD files to the scene.
