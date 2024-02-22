@@ -1,3 +1,6 @@
+SOP Import
+- You can change the Import Path Prefix from /$OS to anything you want if you want more control over the scene hierarchy.
+
 USD Primitive: Any element in your USD scene. Each primitive can perform a different function.
 Primitive Type: The type of primitive defined by its function in the scene, Camera, Lights, meshes, materials.
 Xform: A parent primitive which can be moved around. Any primitive which is a child of an an xform will inherit the transformation from the xform.
@@ -9,8 +12,8 @@ Primitive kinds: A tagging function of USD for defining the use of a primitive w
 > Groups: Arbitrary groupings of other primitives. This can be a parent to any set of familial or similar components/assemblies.
 
 Packed Primitives
-- By default Solaris will create instances of the primitives
-
+- By default Solaris will create instances of the primitives, this can be changed via the Packed Primitives option under the Primitive Definition.
+- For heavy amounts of packed primitives, under the Primitive Definition you can change Packed Primitives to Create Point Instancer. This generates a point cloud to copy the instances to.
 Blue text in LOPs and Solaris context means that they are instances of an object (often referenced from the Prototype primitive). This reuses memory but can have individual transforms.
 
 ## Redshift
