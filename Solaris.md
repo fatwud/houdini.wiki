@@ -16,6 +16,15 @@ Packed Primitives
 - For heavy amounts of packed primitives, under the Primitive Definition you can change Packed Primitives to Create Point Instancer. This generates a point cloud to copy the instances to.
 Blue text in LOPs and Solaris context means that they are instances of an object (often referenced from the Prototype primitive). This reuses memory but can have individual transforms.
 
+Variants: Variation of an asset saved within the asset. Variations can be geometry and/or material based.
+
+Component builder: 4 Different nodes that
+1) Brings in geo
+2) Brings in materials
+3) Assigns materials to components
+4) Outputs to disk as USD.
+Under the advanced settings, there is the "Geo Variant Name", it will by default set to $OS,can be useful to name the node to assetName_variant.
+
 ## Redshift
 
 # Activating Motion Blur
