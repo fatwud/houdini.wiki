@@ -2,6 +2,10 @@ USD Primitive: Any element in your USD scene. Each primitive can perform a diffe
 Xform: A parent primitive which can be moved around. Any primitive which is a child of an an xform will inherit the transformation from the xform.
 Scope: A parent primitive which cannot be moved around. Useful for organizing your scene and nesting primitives within other primitives.
 Sublayer: Imports from USD files or other LOP node chains. Most basic way to add USD files to the scene.
+Primitive kinds: A tagging function of USD for defining the use of a primitive within the scene.
+> Component: a single asset which is not made up of other assets. Eg: a door, a leaf, a window.
+> Assembly: An important compiled asset made up of various other assets. Eg: A house made up of windows, doors, walls  ect.
+> Groups: Arbitrary groupings of other primitives. This can be a parent to any set of familial or similar components/assemblies.
 
 ## Redshift
 
