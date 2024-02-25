@@ -49,6 +49,20 @@ Instancer node:
 
 The layout node is for a bit more manual placement, the instancer node is for some more procedural or point cloud placement.
 
+Primvars: All of the defining features that exist on a primitive (normals, uv's, point position). You can create custom primvars. Some attributes, when brought in get changed to a specific USD name. For example, Cd gets changed to displayColor.
+Some main changes,
+- Cd = displayColor
+- N = normals
+- P = points
+- uv = st
+- v = velocities
+Custom attributesl retain their names.
+
+To keep USD small, only changes to USD files need to be tracked. For example, for a material saved via Material X to disk in USD any of the default shader values don't need to be written to disk, only if they are changed.
+
+## Material X
+- At its core, Material X allows you to create materials that can be used in a wide range of render engines.
+
 ## Redshift
 
 # Activating Motion Blur
