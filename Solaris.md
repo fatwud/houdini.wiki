@@ -63,6 +63,11 @@ To keep USD small, only changes to USD files need to be tracked. For example, fo
 ## Material X
 - At its core, Material X allows you to create materials that can be used in a wide range of render engines.
 
+## Simulations in Solaris
+- Using the SOP import node you can bring in the simulation. Useful to create a prefix path, called /sim to organizer a bit better.
+- Make sure to set the pscale before importing (if not it can default to 1).
+- Important to clean the simulation (delete unused/non-important attributes) before importing.
+- When saving out with the USD ROP you set the Valid Frame Range to the frame range that you want. However, in the Output File there is no need to use the $F to denote different USD files per frame as the USD file will contain them all. If the simulation is very large it can be advantageous to save out each frame as its on USD file for optimization and readability.
 ## Redshift
 
 # Activating Motion Blur
