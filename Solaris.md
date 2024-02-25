@@ -39,6 +39,8 @@ Layout node:
 - Under the layout asset gallery, you can create a new asset database to hold the assets.
 - You need to drag over the assets from the data base into the layout node.
 - The layout node by default will instance. This is good and speed and performance. This can be change to instanceable reference, to allow changes, like switching different variants.
+- The Flush Data After Each Frame parameter controls whether it writes the data out after each frame is generated. This can also be used to create individual files.
+- The USD Stitch render node can be used to merge USD files representing individual frames by composing them.
 
 Instancer node:
 - You can dive inside the instancer node grab the surface primitive. Inside the node it can be unpacked (unpackusd node) to draw/ create attribute masks which can be fed into the scatter align, or copy and points ect nodes.
