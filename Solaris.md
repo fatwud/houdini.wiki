@@ -45,7 +45,9 @@ Instancer node:
 - After generating the point information, you can use a reference node to copy to the points. 
 - If you want to create variation you can use the explore attribute node to duplicate the variants onto the same location (at origin), then using a collection node to create a collection of the variants to be used in the instancer.
 - Collection takes all of the inputs and assigns a collection name to it. Don't forget to use an * to include all of the children in the primitive component.
+- Under the Prototype tab, select the collection in the Prototype Primitive drop down, and then under Options disable Only Copy Specific Prototype Primitives.
 
+The layout node is for a bit more manual placement, the instancer node is for some more procedural or point cloud placement.
 
 ## Redshift
 
