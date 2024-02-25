@@ -24,11 +24,28 @@ Component builder: 4 Different nodes that
 3) Assigns materials to components
 4) Outputs to disk as USD.
 Under the advanced settings, there is the "Geo Variant Name", it will by default set to $OS,can be useful to name the node to assetName_variant.
+The component node can also include lights and other primitives.
 
 Reference node: Reference the contents of an external USD file/or layers created by other LOP nodes into a branch of the existing scene graph tree. Can also remove or replace existing references. 
 
 Component Geometry Variant node: Add all of the component geometries into a single variant set.
 Explore Variants node: Vizualise, set or extract variants on a primitive.
+
+Instancing is when you only store one asset into memory, but then you copy it to various points. You can apply transformations to instances.
+
+In Solaris there are 2 main nodes, the instancing node and the layout node.
+Layout node:
+- Use the layout asset gallery. Useful to have the thumbnails.
+- Under the layout asset gallery, you can create a new asset database to hold the assets.
+- You need to drag over the assets from the data base into the layout node.
+- The layout node by default will instance. This is good and speed and performance. This can be change to instanceable reference, to allow changes, like switching different variants.
+
+Instancer node:
+- You can dive inside the instancer node grab the surface primitive. Inside the node it can be unpacked (unpackusd node) to draw/ create attribute masks which can be fed into the scatter align, or copy and points ect nodes.
+- After generating the point information, you can use a reference node to copy to the points. 
+- If you want to create variation you can use the explore attribute node to duplicate the variants onto the same location (at origin), then using a collection node to create a collection of the variants to be used in the instancer.
+- Collection takes all of the inputs and assigns a collection name to it. Don't forget to use an * to include all of the children in the primitive component.
+
 
 ## Redshift
 
