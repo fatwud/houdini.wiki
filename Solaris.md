@@ -79,3 +79,11 @@ To activate motion blur with Solaris for Redshift there are a few steps you have
 3) Make sure that under the ****rendersettings**** transformations and shutter are activated (although they don't have to be it is useful for control)
 4) Main shutter speed is controlled on the camera level under the ****sampling**** tab with the ****shutter open**** and ****shutter close**** parameters.
 TIP: You can also adjust the length of the blur by changing the ****Frame Duration**** (which will leave the "shutter" open for longer if higher, causing more blur or less if the reverse) and the ****Deform/Particle steps**** tab, these will produce more accurate interpolation, which may not always be wanted. These can be found under the ****rendergeometrysettings****.
+
+# Snap Shots
+Using the Render Gallery feature you can take snapshots of the viewport to view for later, as well as to act as a scene state.
+If you are using ACES and you want to save out a simple test render, you need to change a few settings when saving (accessed by right clicking on the image in the Render Gallery viewport).
+Color Space: Bake to OpenColorIO Display/View
+OCIO Display: sRGB - Display
+OCIO View: ACES 1.0 - SDR Video
+These settings will ensure the saved image matches the viewport.
