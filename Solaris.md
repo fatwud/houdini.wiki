@@ -87,3 +87,6 @@ Color Space: Bake to OpenColorIO Display/View
 OCIO Display: sRGB - Display
 OCIO View: ACES 1.0 - SDR Video
 These settings will ensure the saved image matches the viewport.
+
+# Lighting
+To use textures (or ramps) in a light, you can directly place the texture in the "Texture" parameter under "Base Properties". However, this is also another way specifically for Redshift. You can create a RS Light Shader, and then under the Redshift tab on the light assign the material to the light shader path.
