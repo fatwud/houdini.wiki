@@ -96,3 +96,4 @@ You can get the warning "The layer imported from SOPs has no save path set. The 
 
 # USD in TOPS
 If using the USD Render File node, make sure to navigate to the Husk Options, and under Other Delegate turn on Redshift.
+You may have to override the output for the Main EXR in the USD Render File in the TOPENT.
