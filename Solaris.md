@@ -90,3 +90,9 @@ These settings will ensure the saved image matches the viewport.
 
 # Lighting
 To use textures (or ramps) in a light, you can directly place the texture in the "Texture" parameter under "Base Properties". However, this is also another way specifically for Redshift. You can create a RS Light Shader, and then under the Redshift tab on the light assign the material to the light shader path.
+
+# SOP Based USD files
+You can get the warning "The layer imported from SOPs has no save path set. The SOPs node's layer will be output to a file path generated from its Houdini Path" You can get around this by turning on the Layer Save Path in the SOP import node.
+
+# USD in TOPS
+If using the USD Render File node, make sure to navigate to the Husk Options, and under Other Delegate turn on Redshift.
