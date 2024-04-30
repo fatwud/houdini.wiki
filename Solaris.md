@@ -132,3 +132,34 @@ Add variant to existing
 Configure Layer Node
 -	Acts as a control panel for shaping USD layers
 -	Allows you to designate a defined path to save  out 
+
+# Asset Structure Guidelines
+
+Assets are called models in USD
+Component models are published assets that keep their geo behind a payload
+Assembly models are publishable assets which reference components or other assembly assets
+Published component and assembly models should inherit from a class primitive.
+
+A component is the most basic asset published in USD
+-	Always on the root “xform” prim
+-	Payload makes geometry deferrable
+-	Not referencing external models, saved into one spot on disk
+-	Inherits from at least one Class prim
+
+Simple Component With Purpose Scope
+-	There is no need to mark every primitive with its purpose (Just the parent primitive)
+-	You could define the purpose to be Purpose: proxy and Purpose: render, to help with optimizing scenes.
+
+Scene Assembly
+-	A published asset with aggregates other published component or assembly models together
+-	Intermediate xforms use the group kind
+-	Payload arcs don’t provide benefits when the exist with components.
+
+Simple assembly with materials and new geo
+-	Could override materials on individual components with materials in different scope
+-	When new geometry is needed, store it behind a payload and give it the component kind.
+
+Variant Layers
+-	Variants can be store as separate files or all in one layer
+-	One File: Simplifies file management, reduces number of layers USD has to track
+-	Multiple: Maybe easier for tools or pipelines to handle, ex) Layout LOP in Solaris
