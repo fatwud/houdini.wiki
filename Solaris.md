@@ -163,3 +163,7 @@ Variant Layers
 -	Variants can be store as separate files or all in one layer
 -	One File: Simplifies file management, reduces number of layers USD has to track
 -	Multiple: Maybe easier for tools or pipelines to handle, ex) Layout LOP in Solaris
+
+The name attribute will change the name of the mesh
+The path attribute will designate where it should exist in the hierarchy 
+
