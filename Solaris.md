@@ -94,6 +94,8 @@ To use textures (or ramps) in a light, you can directly place the texture in the
 # SOP Based USD files
 You can get the warning "The layer imported from SOPs has no save path set. The SOPs node's layer will be output to a file path generated from its Houdini Path" You can get around this by turning on the Layer Save Path in the SOP import node. A good string to put in can be $JOB/geo/$HIPNAME.$OS.usd
 
+This is critical to understand, if we don't direct the layer save path, it will by default save the model information into a USD file. Where really we should be saving the reference to the USD file on disk, that way we can make changes easier.
+
 
 
 # USD in TOPS
