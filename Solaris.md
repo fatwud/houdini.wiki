@@ -155,6 +155,9 @@ Scene Assembly
 -	Intermediate xforms use the group kind
 -	Payload arcs don’t provide benefits when the exist with components.
 
+
+If you want to use a switch node to control which prims are used, just have it target a specific path and use the switch to control what goes into that path. For example, the renderSettings node reads the desired camera as /camera, instead of /camera/main or /camera/secondary. This way whatever is in the /camera is what is used.
+
 Simple assembly with materials and new geo
 -	Could override materials on individual components with materials in different scope
 -	When new geometry is needed, store it behind a payload and give it the component kind.
