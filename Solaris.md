@@ -102,3 +102,33 @@ This is critical to understand, if we don't direct the layer save path, it will 
 If using the USD Render File node, make sure to navigate to the Husk Options, and under Other Delegate turn on Redshift.
 You may have to override the output for the Main EXR in the USD Render File in the TOPENT.
 
+Variants
+-	A way to store versions of child primitives on their parent.
+-	Variant Set: Contains individual variants that a user can choose
+-	Variants are Flexible: Swap material, geo, change the child hierarchy
+-	Should be store on the root prim of the asset: Allows the variant selection if marked as instanceable or payload is unloaded.
+-	They don’t change the namespace down to the prim that owns the variant set
+For example “/geo/forest/tree/model”, tree can change /model but not above itself
+Use cases
+-	Families of geometry
+-	Levels of detail
+-	Material Assignments
+
+Create LOD
+-	Set the primitive path
+-	Variant set
+-	Variant name root (creating the prefix)
+-	Allows you to create as many LOD as needed
+-	By default this isn’t really a USD way of working, as if you were to write this out, the usda file would contain the information for each LOD explicitly instead of referencing it.
+
+Set Variant
+-	Sets a primitive to a specific variant
+
+Add Variant node
+-	First input is the stage, second input is all the prims to add to a variant
+-	Creates the primitive path for where the variants are going to live
+Add variant to existing
+-	Acts as a for loop, will allow you to add variants to existing prim
+Configure Layer Node
+-	Acts as a control panel for shaping USD layers
+-	Allows you to designate a defined path to save  out 
