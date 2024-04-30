@@ -167,3 +167,43 @@ Variant Layers
 The name attribute will change the name of the mesh
 The path attribute will designate where it should exist in the hierarchy 
 
+ Reference prim path
+-	Allows you to bring in specific branches
+-	However if not careful, the prim path can get messy
+
+Sublayer node brings in the whole file
+Reference node brings in specific prims
+
+Asset Reference
+-	In addition to being able to reference in USD files, the Asset Reference also contains the ability to transform its contents.
+-	It also allows you to bring in variants 
+Payload
+-	Allow you to unload assets from viewports, a special type of reference designed for optimization.
+-	Has a weaker opinion than a Reference
+-	When we unload the a Payload the stage will not load anything in the file being “payloaded”
+-	We can write a lightweight description of the contents (AssetInfo, Variants, Bounding Box) in order to know what is not being loaded into the scene
+-	They main asset loads the payload, the payload then loads the geo and material.
+-	You can unload the payloads by going into the scene graph tree, clicking the mask and selecting unload payload
+-	If you want to single out for loading/unloading, you can flag the L column in the scene graph tree
+-	Using the same mask button, you can select Create Configure Stage Node From Load Mask, which will create a node containing the information for which files to payload.
+
+Stage Manager
+-	A bit of a different User Interface, nice for file navigation
+-	You can use the stage manager to reorganize hierarchies, and add new primitives to organize the stack
+-	It also has transform controls per primitive
+-	Allows for variant setting and payload management
+-	You don’t need to start from scratch, you can use it to reorganize paths from nodes above itself 
+-	This node modifies the data in the scene graph tree. The edits are saved in the HIP file, not the USD file itself.
+
+Primitive LOP
+-	From the path parameter box you can create a bunch of different primitives and paths
+-	Useful for creating an empty scene hierarchies
+-	Parent primitive type sets anything that isn’t a leaf primitive
+
+-	Primitive specifier: Define: Defines the primitive (sets what it is), Over: Override that is coming into the hierarchy, if we place this on top of another primitive it will override it, Class: A primitive from which other primitives inherit properties
+
+
+XFORM VS TRANSFORM LOP
+-	Transform lop: Bring in primitives and do transformations on them
+-	Xform LOP: It can transform primitives as well as create an empty transform primitive, it also has the option to change to edit and act as a transform node.
+
