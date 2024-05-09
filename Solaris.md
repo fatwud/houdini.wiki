@@ -210,3 +210,50 @@ XFORM VS TRANSFORM LOP
 -	Transform lop: Bring in primitives and do transformations on them
 -	Xform LOP: It can transform primitives as well as create an empty transform primitive, it also has the option to change to edit and act as a transform node.
 
+Schema’s
+-	Same thing as a type on a primitive
+-	Ex_ Meshes, Lights, Cameras, Shaders
+-	Defines the supported properties
+Attribute renaming
+-	Common attributes are renamed
+-	P > points
+-	N > normal
+-	V > velocities
+-	uv > st
+
+Primvars
+-	Collect properties that are not in the schema
+-	shop_materialpath > primvar:shop_materialpath
+-	Catchall for anything not defined in the schema
+
+Moving from LOPS to SOPS
+-	LOP Import Camera: Allows you to load your camera in from solaris.
+-	LOP Import: Allows you to bring primitives into the SOP context. This brings info in as a packed USD, we can use the unpack USD node to break it down further. 
+-	The traversal option will determine where it ends the search to load the asset in. You can break up the single packed USD into more packed USDs if needed.
+-	If you want to access the polygons, under the unpack section choose polygons as the output.
+
+Layers
+-	Layers in USD are files on disk, or sections on scenes that we have partitioned out in memory and we will write out later.
+-	The scene graph layer panel allow us to view the layers
+-	Colors around nodes define the different layers (randomly assigned)
+-	Implicit layers: Houdini will determine the best way to save it to disk.
+-	Flatten Implicit: Puts it all into a single flat USD file.
+-	Separate Layers: Keep layers separate into individual files.
+-	Using merge nodes can help us layer things when working in memory (some caveats when referencing or sublayering data in)
+-	The merge node has an option for merge style to identify how the layering should occur.
+
+Configure Layer SOP
+-	Allows us to control layer breaks and designate where layers are saved to disk. 
+-	Most importantly, use this note to save the file path to disk, establish the default primitive location, what to do with input layers (flatten them, ect) and whether or not to start a new layer.
+-	Set input active layer to explicit defines an explicit save path.
+-	Often no need to flatten if there is only one layer.
+
+USD ROP
+-	Output processing: Match output layer extension: ensures that any layers that get saved out match the file type chosen for the output file (so they are all USDA, USDC ect)
+-	Output processing: Use relative paths: Ensures that all paths are relative
+-	This will sublayer in each layer into the USD Master file.
+
+Sublayer
+-	You can then reload the files as a sublayer, either individually or each on its own.
+Examples of composition
+-	If you have 2 primitives that share the same name, and occupy the same location in the stack, the lowest version down will overwrite previous versions
