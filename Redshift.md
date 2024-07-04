@@ -8,3 +8,9 @@
 3) Ensure the light has cast caustic photons enabled.
 
 After that you will need to play around with the blur and number.
+It is also important on the LIGHT to increase the photos and intensity. This will give you more caustic hits, then the blur in the render settings will bring everything together.
+Start with adjusting in this order
+1) Light Photon Number
+2) Light Photon Intensity
+3) Render Settings Blur
+4) Render Settings Number
