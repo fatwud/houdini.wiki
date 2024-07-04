@@ -14,3 +14,7 @@ Start with adjusting in this order
 2) Light Photon Intensity
 3) Render Settings Blur
 4) Render Settings Number
+
+A great way to get a nice look dev is to do all the lighting as normal. Then create a unique caustic light, turning OFF affect diffuse & specular.
+You can also turn off on the material settings under optimizations "Cull Dim Internal Reflections"
+Also worth noting that under the Advanced tab on a Standard Material there is a "Shadow Opacity" tab. By default this is set to 0, but adding it up can give some shadows to the refractions.
