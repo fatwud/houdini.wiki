@@ -18,3 +18,7 @@ Start with adjusting in this order
 A great way to get a nice look dev is to do all the lighting as normal. Then create a unique caustic light, turning OFF affect diffuse & specular.
 You can also turn off on the material settings under optimizations "Cull Dim Internal Reflections"
 Also worth noting that under the Advanced tab on a Standard Material there is a "Shadow Opacity" tab. By default this is set to 0, but adding it up can give some shadows to the refractions.
+
+### Solaris Tidbits
+****Saving EXR****
+When rendering in Solaris, using the USD Render Rop, if you DONT override the output image and instead drive it from the render settings node, you need to make sure that under File Output in the Redshift tab, "Enable Native EXR File Output" is turned on.
