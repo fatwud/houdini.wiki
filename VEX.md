@@ -1,3 +1,6 @@
+# Storing array on attribute vs variable
+If storing on a variable, use the syntax "int myarray[]", if storing on an attribute use "i[]myarray".
+
 # Referencing/Reading Data
 
 Typically if you want to read data in vex you will use some for of the following function
