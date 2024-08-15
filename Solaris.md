@@ -1,3 +1,6 @@
+### __class__ primitive
+The class primitive type is a special primitive that is not composed in the scene by default. It is skipped unless it is specifically asked for by one of the child primitives.
+
 SOP Import
 - You can change the Import Path Prefix from /$OS to anything you want if you want more control over the scene hierarchy.
 
