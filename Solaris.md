@@ -1,6 +1,8 @@
 ### SOP Import
 When initially using the SOP Import node, you may notice an warning saying that the imported SOPs have no saved path and that the layer will be output to a file path based on its Houdini path. You can avoid this if desired by explicitly defining the Later Save Path via the parameter. You can always edit this later on via the Configure Layer node
 
+The attributes "name" and "path" are protected. If geometry other other types of data possess these attributes, it will affect the hierarchical relationship of a data's path. Important to note, that if the name/path is relative, by containing a "/" in front, it will automatically assign that as the path. For example if the name is "/box", it will automatically create just the "box" on the highest level. However if the name was "geo/box", you would instead get "sopimport/geo/box", or whatever you have named the sop import node. This is useful to define hierarchies in the sop step.
+
 ### "__Class__" primitive
 The class primitive type is a special primitive that is not composed in the scene by default. It is skipped unless it is specifically asked for by one of the child primitives.
 
