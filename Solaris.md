@@ -1,3 +1,7 @@
+### Reference
+
+If you get the error, unable to find layer file or cannot determine file format, try placing quotes around the location, even if its relative. Such as "$HIP/usd/usdScene", where the quotes ARE included.
+
 ### SOP Import
 When initially using the SOP Import node, you may notice an warning saying that the imported SOPs have no saved path and that the layer will be output to a file path based on its Houdini path. You can avoid this if desired by explicitly defining the Later Save Path via the parameter. You can always edit this later on via the Configure Layer node
 
