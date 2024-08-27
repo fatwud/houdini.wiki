@@ -1,3 +1,6 @@
+### Solaris Samples
+To show samples in Solaris with Redshift you must check show samples AND have bucket rendering turned on, it will not render with progressive.
+
 ### Material Override
 * For Houdini, go to the ROP Redshift settings, check override material, and replace with a clay material. Unfortunately there is no default clay preset inside of Houdini.
 
