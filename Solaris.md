@@ -271,3 +271,6 @@ Sublayer
 -	You can then reload the files as a sublayer, either individually or each on its own.
 Examples of composition
 -	If you have 2 primitives that share the same name, and occupy the same location in the stack, the lowest version down will overwrite previous versions
+
+# Variants
+- To create a variant, drop down an "Add Variant" node. The variant set is the name that will appear when right clicking on the asset in the scene graph tree. Very important, the variant source primitive section defines the root path of the primitive that should be copied for each variants input. That is to say, you need to set this to the primpath location for each variant. So if you have 5 lights, and each lights prim path is /light, then you need to set it to /light. If it was 5 pig models stored at /pigModel/1, /2, /3, ect, then you would use /pigModel. If not set properly then the variants will not be imported.
