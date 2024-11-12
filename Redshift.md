@@ -25,3 +25,6 @@ Also worth noting that under the Advanced tab on a Standard Material there is a 
 ### Solaris Tidbits
 ****Saving EXR****
 When rendering in Solaris, using the USD Render Rop, if you DONT override the output image and instead drive it from the render settings node, you need to make sure that under File Output in the Redshift tab, "Enable Native EXR File Output" is turned on.
+
+### Lighting Tricks
+For dome light, reduce the contribution in the diffuse channel to 0 provide a fill in light without affecting the colour and shadows too much.
