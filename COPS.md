@@ -10,3 +10,10 @@ Core Coperncius (COPS) Concepts
 - One way to inspect values is to go into the composite view, right-click and select inspect. This is important because even though an image may look black (0) or white (1), they can extend beyond that, so that it may look like white (1) but actually is white (5).
 - The settings on the COPnet are known as layer properties. Some nodes can have their own or different layer properties INSIDE of the COPnet.
 - The base size in not 0,0 to 1,1. Its -1,-1, to 1,1 with 0,0 being the center.
+
+Size Reference
+- Defines the output for a particular node. This allows us to change the resolution of a node by plugging the layer output into a source input.
+
+3D Noise
+- Pulse length, adjusts the length of the noise in the 3rd dimension, making it larger means that will "move" faster when animated.
+- Time scale, adjusts how quickly we move through the 3rd dimension. 
