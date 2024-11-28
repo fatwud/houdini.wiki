@@ -4,4 +4,9 @@ Core Coperncius (COPS) Concepts
 - This means that you can treat COPnets as volumes to fetch data & volume sample.
 - COPs works in a left to right workflow, exact voxel being treated as a pixel, each pixel having a value.
 - If you want to reference something inside of a COPnet without connecitng it to an output you can ctrl+C & ctrl+v the outputnode from inside the COPnet into another parameter and add "op:" in front of it, for example, "op:/obj/geo1/copnet1/null"
-- Each node has various output types designated by the color of the output dot on the right side of the node. Blue for mono (single channel), orange for "UV", (dual channel), green for RGB (trichannel), yellow for RGBA (quadchannel). There are conversion nodes to help work between different channel types as some inputs expect certain channels.
+- Each node has various output types designated by the color of the output dot on the right side of the node. Blue for mono (single channel), orange for "UV", (dual channel), green for RGB (trichannel), yellow for RGBA (quadchannel). There are conversion nodes to help work between different channel types as some inputs expect certain channels. There is a fifth, geometry designated by red that can be brought in by some nodes.
+- There is also a light blue "id" channel, that is a int value per ID, for something like the tile node (each tile has a unique ID).
+- Some nodes allow you to change what you are previewing, you can do this by clicking on the bottom right corner of the node if it has the option, like the tile node will have "tiles" listed.
+- One way to inspect values is to go into the composite view, right-click and select inspect. This is important because even though an image may look black (0) or white (1), they can extend beyond that, so that it may look like white (1) but actually is white (5).
+- The settings on the COPnet are known as layer properties. Some nodes can have their own or different layer properties INSIDE of the COPnet.
+- The base size in not 0,0 to 1,1. Its -1,-1, to 1,1 with 0,0 being the center.
