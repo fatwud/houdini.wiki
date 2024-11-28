@@ -13,6 +13,7 @@ Core Coperncius (COPS) Concepts
 
 Size Reference
 - Defines the output for a particular node. This allows us to change the resolution of a node by plugging the layer output into a source input.
+- You don't need to use the size ref for every single node, if you simply plug the previous node into a size_ref input, it will adopt the size ref of the previous node.
 
 3D Noise
 - Pulse length, adjusts the length of the noise in the 3rd dimension, making it larger means that will "move" faster when animated.
