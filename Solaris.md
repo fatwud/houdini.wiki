@@ -274,3 +274,8 @@ Examples of composition
 
 # Variants
 - To create a variant, drop down an "Add Variant" node. The variant set is the name that will appear when right clicking on the asset in the scene graph tree. Very important, the variant source primitive section defines the root path of the primitive that should be copied for each variants input. That is to say, you need to set this to the primpath location for each variant. So if you have 5 lights, and each lights prim path is /light, then you need to set it to /light. If it was 5 pig models stored at /pigModel/1, /2, /3, ect, then you would use /pigModel. If not set properly then the variants will not be organized correctly.
+
+# Scene Structure & Organization
+
+Graft Branches
+Takes prims/branches form the second input and attaches them onto branches of the scene graph tree in the first input. Important, this will let you graft any where you want. So instead of having explicitly state for each light to be placed at scene/lights/light1,light2, light3. You can just have them grafted to scene/lights/. This makes it a bit more procedural. 
