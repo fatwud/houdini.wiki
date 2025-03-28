@@ -284,3 +284,6 @@ To use, on Graft Branches set the primitive path to where you want the graft to 
 Layer Break
 Simple way to think if it is that anything above the layer break is used for reference only.
 For example, lets say you had a camera node that was split into a graft branches as the inline, and then a separate chain. If you add a sop create node on the offshot and dive in, you would be able to use the camera inside of the sopcreate since it is fed directly into it. However when when you graft the branch back into main, a copy of the camera would be made. If you put a layer break after the camera, onto the secondary branch, it will read it only as a reference and not get stored.
+
+# Optimization
+Anything that has a green clock badge (time varying), will flow down stream causing every node beneath it to be time varying and cause it to recook on every frame.
