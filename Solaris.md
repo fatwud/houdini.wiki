@@ -278,4 +278,9 @@ Examples of composition
 # Scene Structure & Organization
 
 Graft Branches
-Takes prims/branches form the second input and attaches them onto branches of the scene graph tree in the first input. Important, this will let you graft any where you want. So instead of having explicitly state for each light to be placed at scene/lights/light1,light2, light3. You can just have them grafted to scene/lights/. This makes it a bit more procedural. 
+Takes prims/branches form the second input and attaches them onto branches of the scene graph tree in the first input. Important, this will let you graft any where you want. So instead of having explicitly state for each light to be placed at scene/lights/light1,light2, light3. You can just have them grafted to scene/lights/. This makes it a bit more procedural.
+To use, on Graft Branches set the primitive path to where you want the graft to get send to ex, /shot, and under the source prim, set the source prim path to just / , as this will take all that is above the graft branches.
+
+Layer Break
+Simple way to think if it is that anything above the layer break is used for reference only.
+For example, lets say you had a camera node that was split into a graft branches as the inline, and then a separate chain. If you add a sop create node on the offshot and dive in, you would be able to use the camera inside of the sopcreate since it is fed directly into it. However when when you graft the branch back into main, a copy of the camera would be made. If you put a layer break after the camera, onto the secondary branch, it will read it only as a reference and not get stored.
