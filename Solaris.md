@@ -289,4 +289,4 @@ For example, lets say you had a camera node that was split into a graft branches
 Anything that has a green clock badge (time varying), will flow down stream causing every node beneath it to be time varying and cause it to recook on every frame. You can get around this by caching the frames required by either 
 1) Dropping down a cache node and caching the frames you need (setting it to cache all frames can work as long as the cook isn't too heavy)
 2) On the node that is causing the time varying setting the Frame range to "Sample Frame Range"
-3) Caching the USD to disk 
+3) Caching the USD to disk. Note, you don't need to cache the whole stage, you can just cache the area that is causing the time varying.
