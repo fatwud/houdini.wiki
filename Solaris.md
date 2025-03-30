@@ -286,4 +286,7 @@ Simple way to think if it is that anything above the layer break is used for ref
 For example, lets say you had a camera node that was split into a graft branches as the inline, and then a separate chain. If you add a sop create node on the offshot and dive in, you would be able to use the camera inside of the sopcreate since it is fed directly into it. However when when you graft the branch back into main, a copy of the camera would be made. If you put a layer break after the camera, onto the secondary branch, it will read it only as a reference and not get stored.
 
 # Optimization
-Anything that has a green clock badge (time varying), will flow down stream causing every node beneath it to be time varying and cause it to recook on every frame.
+Anything that has a green clock badge (time varying), will flow down stream causing every node beneath it to be time varying and cause it to recook on every frame. You can get around this by caching the frames required by either 
+1) Dropping down a cache node and caching the frames you need (setting it to cache all frames can work as long as the cook isn't too heavy)
+2) On the node that is causing the time varying setting the Frame range to "Sample Frame Range"
+3) Caching the USD to disk 
