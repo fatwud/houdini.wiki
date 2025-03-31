@@ -285,8 +285,15 @@ Layer Break
 Simple way to think if it is that anything above the layer break is used for reference only.
 For example, lets say you had a camera node that was split into a graft branches as the inline, and then a separate chain. If you add a sop create node on the offshot and dive in, you would be able to use the camera inside of the sopcreate since it is fed directly into it. However when when you graft the branch back into main, a copy of the camera would be made. If you put a layer break after the camera, onto the secondary branch, it will read it only as a reference and not get stored.
 
+Reference
+Can pull in USD files and place them where we want them. The graft branches places data from memory into the tree while the reference does the same just with data on disk. However, if you connect data to the right input, it will use the multi-input options and let you access the data from memory.
+The scene graph tree will display the data as green, and in the layers tab it will have a little sticky saying it is a reference. This is important because when it gets saved the data will be saved into its only layer. You may want to drop a Configure Layers node so that way you can explicitly set the path.
+
+One downside with this is that a reference may only display one primitive. This is because you cannot reference a root level, so if your data is stored at /box, /cone, /grid. Only one of them would be displayed. To reference all three of the above you would have to connect the network 3 times, one for each primitive, then explicitly define which one you want to bring in on the reference node.
+
 # Optimization
 Anything that has a green clock badge (time varying), will flow down stream causing every node beneath it to be time varying and cause it to recook on every frame. You can get around this by caching the frames required by either 
 1) Dropping down a cache node and caching the frames you need (setting it to cache all frames can work as long as the cook isn't too heavy)
 2) On the node that is causing the time varying setting the Frame range to "Sample Frame Range"
 3) Caching the USD to disk. Note, you don't need to cache the whole stage, you can just cache the area that is causing the time varying.
+
