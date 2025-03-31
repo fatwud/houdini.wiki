@@ -291,6 +291,11 @@ The scene graph tree will display the data as green, and in the layers tab it wi
 
 One downside with this is that a reference may only display one primitive. This is because you cannot reference a root level, so if your data is stored at /box, /cone, /grid. Only one of them would be displayed. To reference all three of the above you would have to connect the network 3 times, one for each primitive, then explicitly define which one you want to bring in on the reference node.
 
+Layering/Composition Arcs
+Each new layer can override or add new information from the previous layers. The USD term for these overrides are called opinioning.
+Composition arcs have a strength ordering which determines which takes priority. LIVEPRS, Locals, Inherits, Variant Sets, Reference, Payload, Specialize.
+This means that references may not override sublayers (locals higher then references). For example, if you have a sublayered box, then a reference with animated transformation data, the transformation won't carry over as the sublayer has its own information about the position information (its own opinion) which is stronger than a reference. 
+
 # Optimization
 Anything that has a green clock badge (time varying), will flow down stream causing every node beneath it to be time varying and cause it to recook on every frame. You can get around this by caching the frames required by either 
 1) Dropping down a cache node and caching the frames you need (setting it to cache all frames can work as long as the cook isn't too heavy)
