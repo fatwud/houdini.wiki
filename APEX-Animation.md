@@ -1,3 +1,11 @@
+Unlike VOPs, to make a node in the APEX network view you need to make a node in SOPs that you can write to, such as the stash node.
+With APEX, you build the graph for the functions to occur, then store that graph as geometry.
+APEX is its own evaluation graph, as such its performance is much faster.
+ 
+
+
+
+
 - Apex selection sets:
 Panes, animation layers, selection sets
 Mirroring + mirror patterning
@@ -21,3 +29,9 @@ You can doulbe click on the book mark to frame the range
 Right click on the timeslider and show Animation toolbar
 
 Using the flipbook setting with channel scope and blocking turned on you can export an MPLAY animation, do retiming in the mplay viewport then go to animation and export eh keyframes out.
+
+Pack Folder
+- Creates packed primitives, to view use unpack folder.
+
+Auto Rig Node
+- Expects a specific naming structure to be designated above in the pack folder node "skel" for skeleton and "shp" for shape.
